@@ -4,7 +4,7 @@ version = "1.0.0"
 description = "LTX-2 Video Generation Backend"
 requires-python = ">=3.12"
 dependencies = [
-    "pillow>=10.3.0",
+    "pillow>=12.2.0",
     "torch>=2.3.0",
     "huggingface-hub>=0.23.0",
     "tqdm>=4.66.0",
@@ -25,7 +25,7 @@ dependencies = [
     "opencv-python-headless>=4.8.0",
     "fastapi>=0.115.0",
     "uvicorn[standard]>=0.30.0",
-    "python-multipart>=0.0.9",
+    "python-multipart>=0.0.27",
     "triton-windows; sys_platform == 'win32'",
     "triton; sys_platform == 'linux'",
 ]
@@ -45,7 +45,7 @@ ltx-core = { git = "https://github.com/Lightricks/LTX-2.git", subdirectory = "pa
 ltx-pipelines = { git = "https://github.com/Lightricks/LTX-2.git", subdirectory = "packages/ltx-pipelines", rev = "a2c3f24078eb918171967f74b6f66b756b29ee45" }
 
 [project.optional-dependencies]
-test = ["pytest>=8.0", "requests>=2.31", "httpx>=0.27"]
+test = ["pytest>=9.0.3", "requests>=2.33.0", "httpx>=0.27"]
 dev = ["pyright>=1.1.380", "debugpy>=1.8"]
 
 [tool.pytest.ini_options]
